@@ -30,3 +30,30 @@ Logs/
 # Local user settings
 *.user
 *.suo
+
+# UiPath Studio generated metadata
+**/.objects/
+**/.project/
+
+# UiPath local Studio settings
+**/settings/
+
+# UiPath local and temporary data
+**/.local/
+**/.screenshots/
+**/TestResults/
+**/Logs/
+
+# UiPath local settings and metadata
+**/.settings/
+**/.tmh/
+
+# Generated API automation reports
+03-API-Automation/Data/Output/*.xlsx
+
+# Development assistant instructions
+03-API-Automation/AGENTS.md
+
+# Development assistant instructions
+03-API-Automation/AGENTS.md
+03-API-Automation/CLAUDE.md
